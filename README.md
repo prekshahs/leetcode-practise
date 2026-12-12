@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/prekshahs/leetcode-practise/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/prekshahs/leetcode-practise/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Math
 |  |
 | ------- |
@@ -21,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/prekshahs/leetcode-practise/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/prekshahs/leetcode-practise/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -30,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/prekshahs/leetcode-practise/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Interactive
 |  |
 | ------- |
@@ -38,4 +42,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
