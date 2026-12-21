@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/prekshahs/leetcode-practise/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/prekshahs/leetcode-practise/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0268-missing-number](https://github.com/prekshahs/leetcode-practise/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/prekshahs/leetcode-practise/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
