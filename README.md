@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/prekshahs/leetcode-practise/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/prekshahs/leetcode-practise/tree/master/0268-missing-number) |
+| [0441-arranging-coins](https://github.com/prekshahs/leetcode-practise/tree/master/0441-arranging-coins) |
 ## Binary Search
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/prekshahs/leetcode-practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prekshahs/leetcode-practise/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/prekshahs/leetcode-practise/tree/master/0374-guess-number-higher-or-lower) |
+| [0441-arranging-coins](https://github.com/prekshahs/leetcode-practise/tree/master/0441-arranging-coins) |
 ## Bit Manipulation
 |  |
 | ------- |
